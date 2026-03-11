@@ -1,0 +1,131 @@
+import React from "react";
+import { motion } from "framer-motion";
+import { Card, CardContent } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+import { Mail, BookOpen, Users, Church } from "lucide-react";
+
+export default function MinistryWebsite() {
+  return (
+    <div className="min-h-screen bg-white text-slate-800">
+      {/* Header */}
+      <header className="border-b bg-white">
+        <div className="max-w-6xl mx-auto px-6 py-5 flex justify-between items-center">
+          <h1 className="text-2xl font-semibold tracking-tight">Isaac Volemi Ministries</h1>
+          <nav className="hidden md:flex gap-8 text-sm font-medium">
+            <a className="hover:text-slate-600" href="#about">About</a>
+            <a className="hover:text-slate-600" href="#ministries">Ministries</a>
+            <a className="hover:text-slate-600" href="#sermons">Sermons</a>
+            <a className="hover:text-slate-600" href="#contact">Contact</a>
+          </nav>
+          <Button variant="outline" className="hidden md:inline-flex">Get in Touch</Button>
+        </div>
+      </header>
+
+      {/* Hero */}
+      <section className="py-24 px-6">
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6 }}
+          className="max-w-4xl mx-auto text-center"
+        >
+          <h2 className="text-4xl md:text-5xl font-semibold leading-tight mb-6">
+            Biblical Teaching • Pastoral Care • Community Impact
+          </h2>
+          <p className="text-lg text-slate-600 mb-10 leading-relaxed">
+            A Christ-centered ministry committed to spiritual growth, discipleship, and compassionate service to individuals, families, and communities.
+          </p>
+          <div className="flex justify-center gap-4 flex-wrap">
+            <Button className="px-8">View Sermons</Button>
+            <Button variant="outline" className="px-8">Ministry Profile</Button>
+          </div>
+        </motion.div>
+      </section>
+
+      {/* About */}
+      <section id="about" className="py-20 px-6 bg-slate-50">
+        <div className="max-w-5xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+          <motion.img
+            initial={{ opacity: 0 }}
+            whileInView={{ opacity: 1 }}
+            transition={{ duration: 0.6 }}
+            src="https://images.unsplash.com/photo-1544005313-94ddf0286df2"
+            alt="Ministry profile"
+            className="rounded-2xl shadow-md"
+          />
+          <div>
+            <h3 className="text-3xl font-semibold mb-6">About the Ministry</h3>
+            <p className="mb-4 text-lg leading-relaxed text-slate-700">
+              Isaac Volemi Ministries is devoted to sound biblical teaching, pastoral counseling, leadership development, and community transformation through the Gospel.
+            </p>
+            <p className="text-lg leading-relaxed text-slate-700">
+              The ministry provides spiritual guidance, discipleship training, and mission outreach programs that equip believers for faithful Christian living and service.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Ministry Areas */}
+      <section id="ministries" className="py-20 px-6 bg-white">
+        <div className="max-w-6xl mx-auto">
+          <h3 className="text-3xl font-semibold text-center mb-14">Ministry Areas</h3>
+          <div className="grid md:grid-cols-4 gap-8">
+            {[
+              { icon: <Church className="w-7 h-7" />, title: "Preaching & Teaching", desc: "Expository preaching and practical Bible teaching for spiritual growth." },
+              { icon: <Users className="w-7 h-7" />, title: "Pastoral Care", desc: "Biblical counseling, mentorship, and spiritual direction." },
+              { icon: <BookOpen className="w-7 h-7" />, title: "Discipleship", desc: "Equipping believers through structured training and leadership development." },
+              { icon: <Mail className="w-7 h-7" />, title: "Missions & Outreach", desc: "Community evangelism, mission partnerships, and compassion ministries." }
+            ].map((item, i) => (
+              <Card key={i} className="rounded-2xl shadow-sm hover:shadow-md transition">
+                <CardContent className="p-8 text-center">
+                  <div className="flex justify-center mb-5 text-slate-700">{item.icon}</div>
+                  <h4 className="font-semibold text-xl mb-3">{item.title}</h4>
+                  <p className="text-slate-600 leading-relaxed">{item.desc}</p>
+                </CardContent>
+              </Card>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Sermons */}
+      <section id="sermons" className="py-20 px-6 bg-slate-50">
+        <div className="max-w-6xl mx-auto">
+          <h3 className="text-3xl font-semibold text-center mb-14">Sermons & Teachings</h3>
+          <div className="grid md:grid-cols-3 gap-8">
+            {[1, 2, 3].map((item) => (
+              <Card key={item} className="rounded-2xl shadow-sm hover:shadow-md transition">
+                <CardContent className="p-6">
+                  <div className="h-44 bg-slate-200 rounded-xl mb-5" />
+                  <h4 className="font-semibold mb-2">Sermon Title</h4>
+                  <p className="text-sm text-slate-600 mb-4 leading-relaxed">
+                    Summary of the sermon message and key scriptural emphasis.
+                  </p>
+                  <Button variant="outline" className="w-full">Watch or Read</Button>
+                </CardContent>
+              </Card>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Contact */}
+      <section id="contact" className="py-24 px-6 bg-white">
+        <div className="max-w-3xl mx-auto text-center">
+          <h3 className="text-3xl font-semibold mb-6">Contact the Ministry</h3>
+          <p className="text-slate-600 mb-10 leading-relaxed">
+            For speaking invitations, counseling appointments, ministry partnerships, or prayer requests, please get in touch.
+          </p>
+          <Button className="px-10 py-6 text-base rounded-xl">
+            Send Message
+          </Button>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="border-t py-8 text-center text-sm text-slate-500 bg-white">
+        © {new Date().getFullYear()} Isaac Volemi Ministries. All rights reserved.
+      </footer>
+    </div>
+  );
+}

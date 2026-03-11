@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Isaac Volemi Ministries</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    body { margin:0; font-family: 'Roboto', sans-serif; color:#1e293b; background:#f0f4f8; }
+    header { border-bottom:1px solid #cbd5e1; padding:20px 10%; display:flex; justify-content:space-between; align-items:center; background:#ffffff; }
+    header h1 { margin:0; font-size:24px; color:#0f172a; }
+    nav a { margin-left:25px; text-decoration:none; color:#334155; font-size:14px; font-weight:500; }
+    nav a:hover { color:#0f172a; }
+    section { padding:80px 10%; }
+    .hero { text-align:center; padding:120px 10% 80px; background:#1e40af; color:white; }
+    .hero h2 { font-size:40px; margin-bottom:20px; }
+    .hero p { max-width:700px; margin:0 auto 30px; line-height:1.6; }
+    .btn { display:inline-block; padding:12px 26px; margin:6px; border-radius:6px; text-decoration:none; font-size:14px; font-weight:500; }
+    .btn-primary { background:#facc15; color:#0f172a; font-weight:700; }
+    .btn-outline { border:2px solid #facc15; color:#0f172a; font-weight:700; }
+    .light { background:#f8fafc; }
+    .grid { display:grid; gap:30px; }
+    .grid-2 { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); align-items:center; }
+    .grid-3 { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+    .card { border:1px solid #e2e8f0; border-radius:10px; padding:25px; background:white; }
+    .card h4 { margin-top:0; color:#0f172a; }
+    footer { border-top:1px solid #cbd5e1; text-align:center; padding:30px 10%; font-size:13px; color:#64748b; background:#ffffff; }
+    img { max-width:100%; border-radius:12px; }
+    form { display:flex; flex-direction:column; max-width:500px; margin:auto; }
+    form input, form textarea { padding:12px; margin-bottom:15px; border-radius:6px; border:1px solid #cbd5e1; font-size:14px; }
+    form button { background:#facc15; color:#0f172a; border:none; border-radius:6px; padding:12px; font-weight:700; cursor:pointer; }
+    form button:hover { background:#eab308; }
+    .video { width:100%; height:220px; background:#cbd5e1; display:flex; align-items:center; justify-content:center; color:#64748b; font-size:16px; border-radius:12px; }
+    .event { border:1px solid #e2e8f0; border-radius:10px; padding:20px; background:white; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Isaac Volemi Ministries</h1>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#ministries">Ministries</a>
+    <a href="#sermons">Sermons</a>
+    <a href="#contact">Contact</a>
+    <a href="#donate">Donate</a>
+    <a href="#events">Events</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Biblical Teaching • Pastoral Care • Community Impact</h2>
+  <p>A Christ-centered ministry committed to spiritual growth, discipleship, and compassionate service to individuals, families, and communities.</p>
+  <a class="btn btn-primary" href="#sermons">View Sermons</a>
+  <a class="btn btn-outline" href="#about">Ministry Profile</a>
+</section>
+
+<section id="about" class="light">
+  <div class="grid grid-2">
+    <div>
+      <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2" alt="Isaac Volemi" />
+    </div>
+    <div>
+      <h3>About the Ministry</h3>
+      <p>Isaac Volemi Ministries is devoted to sound biblical teaching, pastoral counseling, leadership development, and community transformation through the Gospel.</p>
+      <p>The ministry provides spiritual guidance, discipleship training, and mission outreach programs that equip believers for faithful Christian living and service.</p>
+    </div>
+  </div>
+</section>
+
+<section id="ministries">
+  <h3 style="text-align:center; margin-bottom:40px;">Ministry Areas</h3>
+  <div class="grid grid-3">
+    <div class="card"><h4>Preaching & Teaching</h4><p>Expository preaching and practical Bible teaching for spiritual growth.</p></div>
+    <div class="card"><h4>Pastoral Care</h4><p>Biblical counseling, mentorship, and spiritual direction.</p></div>
+    <div class="card"><h4>Discipleship</h4><p>Equipping believers through structured training and leadership development.</p></div>
+    <div class="card"><h4>Missions & Outreach</h4><p>Community evangelism, mission partnerships, and compassion ministries.</p></div>
+  </div>
+</section>
+
+<section id="sermons" class="light">
+  <h3 style="text-align:center; margin-bottom:40px;">Sermons & Teachings</h3>
+  <div class="grid grid-3">
+    <div class="card"><div class="video">Video/Audio Player Placeholder</div><h4>Sermon Title</h4><p>Summary of the sermon message and key scriptural emphasis.</p></div>
+    <div class="card"><div class="video">Video/Audio Player Placeholder</div><h4>Sermon Title</h4><p>Summary of the sermon message and key scriptural emphasis.</p></div>
+    <div class="card"><div class="video">Video/Audio Player Placeholder</div><h4>Sermon Title</h4><p>Summary of the sermon message and key scriptural emphasis.</p></div>
+  </div>
+</section>
+
+<section id="donate">
+  <h3 style="text-align:center; margin-bottom:20px;">Support the Ministry</h3>
+  <div style="text-align:center;">
+    <a class="btn btn-primary" href="#">Donate via Mpesa</a>
+    <a class="btn btn-outline" href="#">Donate via PayPal</a>
+  </div>
+</section>
+
+<section id="events" class="light">
+  <h3 style="text-align:center; margin-bottom:40px;">Upcoming Events</h3>
+  <div class="grid grid-3">
+    <div class="event"><h4>Community Outreach</h4><p>Date: 20th March 2026</p><p>Location: Nairobi</p></div>
+    <div class="event"><h4>Biblical Leadership Workshop</h4><p>Date: 5th April 2026</p><p>Location: Nairobi</p></div>
+    <div class="event"><h4>Pastoral Counseling Seminar</h4><p>Date: 15th April 2026</p><p>Location: Nairobi</p></div>
+  </div>
+</section>
+
+<section id="contact">
+  <div style="max-width:500px; margin:auto;">
+    <h3 style="text-align:center; margin-bottom:20px;">Contact the Ministry</h3>
+    <form>
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  © 2026 Isaac Volemi Ministries. All rights reserved.
+</footer>
+
+</body>
+</html>
